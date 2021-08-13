@@ -1,4 +1,4 @@
-## TweetSets (TS) data dictionary
+### Updated 8/13/2021
 
 When `store_tweet` is `True`, all fields present in the tweet's JSON representation are available in the JSON extract. A subset of those fields are exposed in the CSV extract; an overlapping but slightly different set of fields are searchable in the Elasticsearch (ES) index. 
 
