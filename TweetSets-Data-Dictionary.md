@@ -1,5 +1,7 @@
 ### Updated 8/13/2021
 
+For more information, see the full version of the [schema](https://github.com/gwu-libraries/TweetSets/blob/t128-refactor-loader/tweet_schema_readable.txt) used by TweetSets in parsing the tweet JSON. 
+
 When `store_tweet` is `True`, all fields present in the tweet's JSON representation are available in the JSON extract. A subset of those fields are exposed in the CSV extract; an overlapping but slightly different set of fields are searchable in the Elasticsearch (ES) index. 
 
 CSV fields are derived (with some exceptions, as noted below) from the [twarc.json2csv tool, v. 1.12.1](https://github.com/DocNow/twarc/blob/v1.12.1/twarc/json2csv.py). 
