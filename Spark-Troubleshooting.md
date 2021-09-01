@@ -1,0 +1,2 @@
+#### Problem: Spark loader cannot find file
+1. Make sure the NFS mounts for the `dataset_loading` and `tweetset_data/full_datasets` directories are accessible from all nodes in the cluster. The directories need to be mounted **before** starting the Spark Docker containers in order that they be available within said containers. 
