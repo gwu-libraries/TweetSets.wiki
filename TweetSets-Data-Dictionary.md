@@ -45,7 +45,7 @@ In the following definitions, elements are presumed to lie at the root of the Tw
 | `user_utc_offset` | `user_utc_offset` |  |
 | `user_time_zone` | `user_time_zone ` | `user.time_zone` |
 | `user_language` |  |  `user.lang` |
-|  | `mention_user_ids` | the `id_str` elements from either `extended_tweet.entities.user_mentions` (if present) or `entities.user_mentions`. |
-|  | `mention_screen_names` | the `screen_name` elements from either `extended_tweet.entities.user_mentions` (if present) or `entities.user_mentions`. |
+|   | `mention_user_ids` | the `id_str` elements from either `extended_tweet.entities.user_mentions` (if present) or `entities.user_mentions`. | 
+|   | `mention_screen_names` | the `screen_name` elements from either `extended_tweet.entities.user_mentions` (if present) or `entities.user_mentions`. |
 |  | `has_geo` | Boolean field; `true` if any of the following fields are present: `geo`, `place`, `coordinates`. |
 |  | `has_media` | Boolean; `true` if any of the following are present: `entities.media`, `extended_tweet.entities.media`. |
